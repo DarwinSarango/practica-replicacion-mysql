@@ -1,0 +1,13 @@
+# MySQL data directories
+master/data/
+slave1/data/
+slave2/data/
+
+# Logs
+*.log
+master/logs/
+slave1/logs/
+slave2/logs/
+
+# Other
+.DS_Store
